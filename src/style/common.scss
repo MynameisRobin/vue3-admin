@@ -1,0 +1,78 @@
+// @import "./element-variables.scss";
+
+.common-pagination {
+  // text-align: right;
+  // margin-top: 5px;
+}
+
+.common-btn {
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.common-dialog-title {
+  font-size: 18px;
+  color: #fff;
+}
+
+.common-table-background {
+  // background-color: $--color-primary !important;
+  // background-color: rgba(55, 86, 22, 0.1) !important;
+}
+
+.common-top {
+  // padding: 0 30px;
+  // margin-top: 30px;
+}
+
+.common-line {
+  width: 100%;
+  height: 10px;
+  margin: 20px 0;
+  background: #f4f4f4;
+}
+
+.common-sear-btn {
+  margin-bottom: 10px;
+}
+
+.common-form {
+  display: flex;
+  flex-wrap: wrap;
+
+  // justify-content: center;
+  align-items: flex-start;
+
+  .el-form-item {
+    width: 50%;
+  }
+
+  .wfull {
+    width: 100%;
+  }
+
+  .common-form-item-3 {
+    width: auto;
+  }
+
+  .common-form-item-auto {
+    width: auto;
+  }
+
+  .repeat-form {
+    width: 100%;
+
+    .repeat-form-item {
+      display: flex;
+    }
+  }
+}
+
+.common-form-item {
+  display: flex;
+  flex-wrap: wrap;
+
+  // justify-content: center;
+  align-items: center;
+}
